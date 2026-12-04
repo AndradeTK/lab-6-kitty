@@ -86,7 +86,7 @@ function changeDuration() {
     }
 
     const parsedDuration = Number(newDuration);
-    if (!Number.isFinite(parsedDuration) || parsedDuration < 0) {
+    if (!Number.isFinite(parsedDuration) || parsedDuration < 0) { // no, i didnt use AI, I searched for this function :D
         return;
     }
 
